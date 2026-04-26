@@ -1,0 +1,715 @@
+{
+  "Make Collection": {
+    "stroke-weight": {
+      "1": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 1
+        },
+        "$type": "strokeWidth"
+      },
+      "2": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 2
+        },
+        "$type": "strokeWidth"
+      },
+      "4": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 4
+        },
+        "$type": "strokeWidth"
+      },
+      "1-5": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 1.5
+        },
+        "$type": "strokeWidth"
+      },
+      "1-83": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 1.8333333730697632
+        },
+        "$type": "strokeWidth"
+      },
+      "1-67": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 1.6666666269302368
+        },
+        "$type": "strokeWidth"
+      },
+      "2-67": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 2.6666667461395264
+        },
+        "$type": "strokeWidth"
+      },
+      "2-33": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 2.3333332538604736
+        },
+        "$type": "strokeWidth"
+      }
+    },
+    "opacity": {
+      "5": {
+        "$value": {
+          "Mode 1": 5,
+          "Default": 5
+        },
+        "$type": "number"
+      },
+      "60": {
+        "$value": {
+          "Mode 1": 60,
+          "Default": 60
+        },
+        "$type": "number"
+      },
+      "80": {
+        "$value": {
+          "Mode 1": 80,
+          "Default": 80
+        },
+        "$type": "number"
+      },
+      "100": {
+        "$value": {
+          "Mode 1": 100,
+          "Default": 100
+        },
+        "$type": "number"
+      }
+    },
+    "color": {
+      "grey": {
+        "10": {
+          "$value": {
+            "Mode 1": "#1a1a1a",
+            "Default": "#1a1a1a"
+          },
+          "$type": "color"
+        },
+        "31": {
+          "$value": {
+            "Mode 1": "#4a4f55",
+            "Default": "#4a4f55"
+          },
+          "$type": "color"
+        },
+        "85": {
+          "$value": {
+            "Mode 1": "#d9d9d9",
+            "Default": "#d9d9d9"
+          },
+          "$type": "color"
+        },
+        "96": {
+          "$value": {
+            "Mode 1": "#f5f5f5",
+            "Default": "#f5f5f5"
+          },
+          "$type": "color"
+        },
+        "31-50-": {
+          "$value": {
+            "Mode 1": "#ffffff",
+            "Default": "rgba(74, 79, 85, 0.5)"
+          },
+          "$type": "color"
+        },
+        "31-0-": {
+          "$value": {
+            "Mode 1": "#ffffff",
+            "Default": "rgba(74, 79, 85, 0)"
+          },
+          "$type": "color"
+        },
+        "10-90-": {
+          "$value": {
+            "Mode 1": "#ffffff",
+            "Default": "rgba(26, 26, 26, 0.9)"
+          },
+          "$type": "color"
+        },
+        "10-60-": {
+          "$value": {
+            "Mode 1": "#ffffff",
+            "Default": "rgba(26, 26, 26, 0.6)"
+          },
+          "$type": "color"
+        },
+        "10-0-": {
+          "$value": {
+            "Mode 1": "#ffffff",
+            "Default": "rgba(26, 26, 26, 0)"
+          },
+          "$type": "color"
+        },
+        "96-20-": {
+          "$value": {
+            "Mode 1": "#ffffff",
+            "Default": "rgba(245, 245, 245, 0.2)"
+          },
+          "$type": "color"
+        },
+        "31-80-": {
+          "$value": {
+            "Mode 1": "#ffffff",
+            "Default": "rgba(74, 79, 85, 0.8)"
+          },
+          "$type": "color"
+        }
+      },
+      "yellow": {
+        "53": {
+          "$value": {
+            "Mode 1": "#facc15",
+            "Default": "#facc15"
+          },
+          "$type": "color"
+        },
+        "53-10-": {
+          "$value": {
+            "Mode 1": "#ffffff",
+            "Default": "rgba(250, 204, 21, 0.1)"
+          },
+          "$type": "color"
+        },
+        "53-5-": {
+          "$value": {
+            "Mode 1": "#ffffff",
+            "Default": "rgba(250, 204, 21, 0.05)"
+          },
+          "$type": "color"
+        },
+        "53-20-": {
+          "$value": {
+            "Mode 1": "#ffffff",
+            "Default": "rgba(250, 204, 21, 0.2)"
+          },
+          "$type": "color"
+        },
+        "53-30-": {
+          "$value": {
+            "Mode 1": "#ffffff",
+            "Default": "rgba(250, 204, 21, 0.3)"
+          },
+          "$type": "color"
+        },
+        "53-0-": {
+          "$value": {
+            "Mode 1": "#ffffff",
+            "Default": "rgba(250, 204, 21, 0)"
+          },
+          "$type": "color"
+        },
+        "53-90-": {
+          "$value": {
+            "Mode 1": "#ffffff",
+            "Default": "rgba(250, 204, 21, 0.9)"
+          },
+          "$type": "color"
+        }
+      },
+      "white": {
+        "solid": {
+          "$value": {
+            "Mode 1": "#ffffff",
+            "Default": "#ffffff"
+          },
+          "$type": "color"
+        },
+        "-0-2-": {
+          "$value": {
+            "Mode 1": "#ffffff",
+            "Default": "rgba(255, 255, 255, 0.002)"
+          },
+          "$type": "color"
+        }
+      }
+    },
+    "item-spacing": {
+      "8": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 8
+        },
+        "$type": "spacing"
+      },
+      "12": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 12
+        },
+        "$type": "spacing"
+      },
+      "80": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 80
+        },
+        "$type": "spacing"
+      },
+      "s-": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 24
+        },
+        "$type": "spacing"
+      },
+      "s": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 16
+        },
+        "$type": "spacing"
+      },
+      "0-28": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 0.2750000059604645
+        },
+        "$type": "spacing"
+      },
+      "m": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 32
+        },
+        "$type": "spacing"
+      },
+      "-0-25": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": -0.25
+        },
+        "$type": "spacing"
+      },
+      "xl": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 64
+        },
+        "$type": "spacing"
+      },
+      "15-38": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 15.375
+        },
+        "$type": "spacing"
+      },
+      "877-64": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 877.6400146484375
+        },
+        "$type": "spacing"
+      },
+      "xxs": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 4
+        },
+        "$type": "spacing"
+      },
+      "293-83": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 293.8299865722656
+        },
+        "$type": "spacing"
+      },
+      "183-72": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 183.72000122070312
+        },
+        "$type": "spacing"
+      },
+      "216-42": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 216.4199981689453
+        },
+        "$type": "spacing"
+      },
+      "239-33": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 239.3300018310547
+        },
+        "$type": "spacing"
+      },
+      "254-56": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 254.55999755859375
+        },
+        "$type": "spacing"
+      },
+      "230-48": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 230.47999572753906
+        },
+        "$type": "spacing"
+      }
+    },
+    "font-family": {
+      "Font-1": {
+        "$value": {
+          "Mode 1": "String value",
+          "Default": "Roboto"
+        },
+        "$type": "fontFamily"
+      }
+    },
+    "font-size": {
+      "13": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 13
+        },
+        "$type": "fontSize"
+      },
+      "14": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 14
+        },
+        "$type": "fontSize"
+      },
+      "15": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 15
+        },
+        "$type": "fontSize"
+      },
+      "16": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 16
+        },
+        "$type": "fontSize"
+      },
+      "18": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 18
+        },
+        "$type": "fontSize"
+      },
+      "20": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 20
+        },
+        "$type": "fontSize"
+      },
+      "24": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 24
+        },
+        "$type": "fontSize"
+      },
+      "26": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 26
+        },
+        "$type": "fontSize"
+      },
+      "28": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 28
+        },
+        "$type": "fontSize"
+      },
+      "32": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 32
+        },
+        "$type": "fontSize"
+      },
+      "48": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 48
+        },
+        "$type": "fontSize"
+      },
+      "56": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 56
+        },
+        "$type": "fontSize"
+      },
+      "72": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 72
+        },
+        "$type": "fontSize"
+      },
+      "96": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 96
+        },
+        "$type": "fontSize"
+      }
+    },
+    "font-weight": {
+      "400": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 400
+        },
+        "$type": "fontWeight"
+      },
+      "500": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 500
+        },
+        "$type": "fontWeight"
+      },
+      "700": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 700
+        },
+        "$type": "fontWeight"
+      },
+      "900": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 900
+        },
+        "$type": "fontWeight"
+      }
+    },
+    "line-height": {
+      "21": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 21
+        },
+        "$type": "lineHeight"
+      },
+      "26": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 26
+        },
+        "$type": "lineHeight"
+      },
+      "27": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 27
+        },
+        "$type": "lineHeight"
+      },
+      "30": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 30
+        },
+        "$type": "lineHeight"
+      },
+      "36": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 36
+        },
+        "$type": "lineHeight"
+      },
+      "42": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 42
+        },
+        "$type": "lineHeight"
+      },
+      "48": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 48
+        },
+        "$type": "lineHeight"
+      },
+      "72": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 72
+        },
+        "$type": "lineHeight"
+      },
+      "84": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 84
+        },
+        "$type": "lineHeight"
+      },
+      "108": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 108
+        },
+        "$type": "lineHeight"
+      },
+      "19-5": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 19.5
+        },
+        "$type": "lineHeight"
+      },
+      "22-5": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 22.5
+        },
+        "$type": "lineHeight"
+      },
+      "91-2": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 91.19999694824219
+        },
+        "$type": "lineHeight"
+      },
+      "42-25": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 42.25
+        },
+        "$type": "lineHeight"
+      },
+      "29-25": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 29.25
+        },
+        "$type": "lineHeight"
+      },
+      "32-5": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 32.5
+        },
+        "$type": "lineHeight"
+      },
+      "22-75": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 22.75
+        },
+        "$type": "lineHeight"
+      }
+    },
+    "width": {
+      "600": {
+        "$value": {
+          "Mode 1": 600,
+          "Default": 600
+        },
+        "$type": "size"
+      },
+      "650": {
+        "$value": {
+          "Mode 1": 650,
+          "Default": 650
+        },
+        "$type": "size"
+      },
+      "700": {
+        "$value": {
+          "Mode 1": 700,
+          "Default": 700
+        },
+        "$type": "size"
+      },
+      "1200": {
+        "$value": {
+          "Mode 1": 1200,
+          "Default": 1200
+        },
+        "$type": "size"
+      }
+    },
+    "height": {
+      "1140": {
+        "$value": {
+          "Mode 1": 1140,
+          "Default": 1140
+        },
+        "$type": "size"
+      }
+    },
+    "letter-spacing": {
+      "-2-4": {
+        "$value": {
+          "Mode 1": -2.4000000953674316,
+          "Default": -2.4000000953674316
+        },
+        "$type": "letterSpacing"
+      },
+      "-1-4": {
+        "$value": {
+          "Mode 1": -1.399999976158142,
+          "Default": -1.399999976158142
+        },
+        "$type": "letterSpacing"
+      },
+      "-0-5": {
+        "$value": {
+          "Mode 1": -0.5,
+          "Default": -0.5
+        },
+        "$type": "letterSpacing"
+      },
+      "-1-8": {
+        "$value": {
+          "Mode 1": -1.7999999523162842,
+          "Default": -1.7999999523162842
+        },
+        "$type": "letterSpacing"
+      }
+    },
+    "font-style": {
+      "Italic": {
+        "$value": {
+          "Mode 1": 0,
+          "Default": 0
+        },
+        "$type": "fontWeight"
+      }
+    },
+    "radius": {
+      "10": {
+        "$value": {
+          "Mode 1": 10,
+          "Default": 10
+        },
+        "$type": "borderRadius"
+      }
+    }
+  }
+}

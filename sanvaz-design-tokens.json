@@ -1,0 +1,117 @@
+{
+  "Color / Accent": {
+    "accent/main": {
+      "light": "#FFCC33",
+      "dark": "#FFCC33"
+    },
+    "accent/hover": {
+      "light": "#FFD56B",
+      "dark": "#FFD56B"
+    },
+    "accent/active": {
+      "light": "#F8BF1D",
+      "dark": "#F8BF1D"
+    },
+    "accent/disabled": {
+      "light": "#CB9831",
+      "dark": "#CB9831"
+    }
+  },
+
+  "Color / Text": {
+    "text/primary": {
+      "light": "#1A1A1A",
+      "dark": "#1A1A1A"
+    },
+    "text/body": {
+      "light": "#4A4F55",
+      "dark": "#4A4F55"
+    },
+    "text/muted": {
+      "light": "#7A8088",
+      "dark": "#7A8088"
+    },
+    "text/disabled": {
+      "light": "#B5B8BD",
+      "dark": "#B5B8BD"
+    }
+  },
+
+  "Color / Background": {
+    "bg/main": {
+      "light": "#F7F7F5",
+      "dark": "#0F1115"
+    },
+    "bg/surface": {
+      "light": "#FFFFFF",
+      "dark": "#171A21"
+    },
+    "bg/soft": {
+      "light": "#F1F0EC",
+      "dark": "#1F232C"
+    },
+    "bg/disabled": {
+      "light": "#EFEFEA",
+      "dark": "#2A2F3A"
+    }
+  },
+
+  "Color / Border": {
+    "border/default": {
+      "light": "#E6E6E2",
+      "dark": "#2A2F3A"
+    },
+    "border/strong": {
+      "light": "#CFCFC9",
+      "dark": "#3A404D"
+    },
+    "border/disabled": {
+      "light": "#DCDCD6",
+      "dark": "#3A3F4A"
+    }
+  },
+
+  "Color / Semantic": {
+    "success": {
+      "light": "#2E7D5B",
+      "dark": "#3DDC97"
+    },
+    "warning": {
+      "light": "#F5C542",
+      "dark": "#F5C542"
+    },
+    "error": {
+      "light": "#D64545",
+      "dark": "#FF5C5C"
+    },
+    "info": {
+      "light": "#4A6CF7",
+      "dark": "#6C8CFF"
+    }
+  },
+
+  "UI / Radius": {
+    "sm": "8px",
+    "md": "12px",
+    "lg": "16px",
+    "xl": "24px"
+  },
+
+  "UI / Spacing": {
+    "1": "4px",
+    "2": "8px",
+    "3": "12px",
+    "4": "16px",
+    "6": "24px",
+    "8": "32px",
+    "12": "48px",
+    "16": "64px",
+    "24": "96px"
+  },
+
+  "UI / Shadow": {
+    "sm": "0px 2px 8px rgba(0,0,0,0.06)",
+    "md": "0px 6px 20px rgba(0,0,0,0.10)",
+    "lg": "0px 12px 40px rgba(0,0,0,0.14)"
+  }
+}
